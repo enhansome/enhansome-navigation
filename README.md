@@ -140,7 +140,7 @@
 
 🦩**六零导航页**
 
-* 项目地址：[lylme\_spage](https://github.com/LyLme/lylme_spage) ⭐ 914 | 🐛 0 | 🌐 PHP | 📅 2026-11-08
+* 项目地址：[lylme\_spage](https://github.com/LyLme/lylme_spage) ⭐ 915 | 🐛 0 | 🌐 PHP | 📅 2026-11-08
 
 * 项目介绍：简洁高效无广告的上网导航和搜索入口，支持后台添加链接、自定义搜索引擎，沉淀最具价值链接，全站无商业推广，简约而不简单。
 
@@ -151,7 +151,7 @@
 
 🦩**WebsiteGuide**
 
-* 项目地址：[WebsiteGuide](https://github.com/mizhexiaoxiao/WebsiteGuide) ⭐ 228 | 🐛 12 | 🌐 Python | 📅 2023-06-30
+* 项目地址：[WebsiteGuide](https://github.com/mizhexiaoxiao/WebsiteGuide) ⭐ 229 | 🐛 12 | 🌐 Python | 📅 2023-06-30
 
 * 企业内部网址导航系统，基于 Python+Django+Vue 开发，具有网址导航、网址管理、用户管理等功能。
 
@@ -221,4 +221,4 @@
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._

@@ -285,7 +285,7 @@
             "open_issues": 0,
             "owner": "LyLme",
             "repo": "lylme_spage",
-            "stars": 914,
+            "stars": 915,
             "topics": [
               "php"
             ]
@@ -308,7 +308,7 @@
             "open_issues": 12,
             "owner": "mizhexiaoxiao",
             "repo": "WebsiteGuide",
-            "stars": 228,
+            "stars": 229,
             "topics": [
               "django",
               "django-ops",
@@ -438,7 +438,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T18:41:55.565Z",
+    "last_updated": "2026-11-30T23:24:27.139Z",
     "original_repository_info": {
       "archived": false,
       "description": "🧭 优秀的导航项目，优质的导航站搜集整理",
