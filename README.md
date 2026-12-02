@@ -65,7 +65,7 @@
 
 🦩**Webstack 网址导航**
 
-* 项目地址：[WebStackPage.github.io](https://github.com/WebStackPage/WebStackPage.github.io) ⭐ 7,367 | 🐛 89 | 🌐 CSS | 📅 2024-05-04
+* 项目地址：[WebStackPage.github.io](https://github.com/WebStackPage/WebStackPage.github.io) ⭐ 7,364 | 🐛 89 | 🌐 CSS | 📅 2024-05-04
 
 * 项目介绍：静态响应式网址导航网站
 
@@ -88,7 +88,7 @@
 
 🦩**OneNav**
 
-* 项目地址：[onenav](https://github.com/helloxz/onenav) ⭐ 3,143 | 🐛 44 | 🌐 JavaScript | 📅 2026-10-29
+* 项目地址：[onenav](https://github.com/helloxz/onenav) ⭐ 3,144 | 🐛 44 | 🌐 JavaScript | 📅 2026-10-29
 
 * 项目介绍：使用 PHP + SQLite 3 开发的书签管理系统，将浏览器书签集中式管理，做到一处部署，随处访问。
 
@@ -114,7 +114,7 @@
 
 🦩**极客猿导航**
 
-* 项目地址：[geek-navigation](https://github.com/geekape/geek-navigation) ⭐ 1,909 | 🐛 28 | 🌐 TypeScript | 📅 2024-07-02
+* 项目地址：[geek-navigation](https://github.com/geekape/geek-navigation) ⭐ 1,907 | 🐛 28 | 🌐 TypeScript | 📅 2024-07-02
 
 * 项目介绍：独立开发者的导航站
 
@@ -184,7 +184,7 @@
 
 🦩**团队服务导航**
 
-* 项目地址：[team-nav](https://github.com/tuituidan/team-nav) ⭐ 563 | 🐛 49 | 🌐 Java | 📅 2025-07-11
+* 项目地址：[team-nav](https://github.com/tuituidan/team-nav) ⭐ 562 | 🐛 49 | 🌐 Java | 📅 2025-07-11
 
 * 项目介绍：前后端完整的网址导航服务，本系统定位于研发团队内部使用，提供多种的卡片图标生成方式，以保持页面美观，能将上传的原型压缩包自动生成可访问的地址。
 
@@ -195,7 +195,7 @@
 
 🦩**运维导航**
 
-* 项目地址：[daohang](https://github.com/zhuima/daohang) ⭐ 271 | 🐛 2 | 🌐 Python | 📅 2023-09-11
+* 项目地址：[daohang](https://github.com/zhuima/daohang) ⭐ 270 | 🐛 2 | 🌐 Python | 📅 2023-09-11
 
 * 项目介绍：运维内部使用的导航地址, 运维导航系统，链接导航系统，网址导航系统，导航页面，导航网址。
 
@@ -221,4 +221,4 @@
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
