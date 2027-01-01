@@ -10,7 +10,7 @@
 [![GitHub Pull Requests](https://img.shields.io/github/stars/eryajf/awesome-navigation)](https://github.com/eryajf/awesome-navigation/stargazers)
 [![HitCount](https://views.whatilearened.today/views/github/eryajf/awesome-navigation.svg)](https://github.com/eryajf/awesome-navigation)
 [![GitHub license](https://img.shields.io/github/license/eryajf/awesome-navigation)](https://github.com/eryajf/awesome-navigation/blob/main/LICENSE)
-[![](https://img.shields.io/badge/Awesome-MyStarList-c780fa?logo=Awesome-Lists)](https://github.com/eryajf/awesome-stars-eryajf#readme) ⭐ 176 | 🐛 0 | 📅 2026-06-25
+[![](https://img.shields.io/badge/Awesome-MyStarList-c780fa?logo=Awesome-Lists)](https://github.com/eryajf/awesome-stars-eryajf#readme) ⭐ 175 | 🐛 0 | 📅 2026-06-25
 
 <p>🧭 优秀的导航项目以及导航站合集 🧭</p>
 
@@ -25,7 +25,7 @@
 
 🦩**van-nav**
 
-* 项目地址：[van-nav](https://github.com/Mereithhh/van-nav) ⭐ 1,287 | 🐛 58 | 🌐 TypeScript | 📅 2025-07-14
+* 项目地址：[van-nav](https://github.com/Mereithhh/van-nav) ⭐ 1,295 | 🐛 2 | 🌐 TypeScript | 📅 2026-12-30
 
 * 项目介绍：一个轻量导航站，汇总你的所有服务。
 
@@ -65,7 +65,7 @@
 
 🦩**Webstack 网址导航**
 
-* 项目地址：[WebStackPage.github.io](https://github.com/WebStackPage/WebStackPage.github.io) ⭐ 7,364 | 🐛 89 | 🌐 CSS | 📅 2024-05-04
+* 项目地址：[WebStackPage.github.io](https://github.com/WebStackPage/WebStackPage.github.io) ⭐ 7,360 | 🐛 91 | 🌐 CSS | 📅 2024-05-04
 
 * 项目介绍：静态响应式网址导航网站
 
@@ -78,9 +78,9 @@
 
 * 其他版本
 
-  * Hugo 版风格一：<https://github.com/shenweiyan/WebStack-Hugo> ⭐ 1,471 | 🐛 2 | 🌐 Go | 📅 2026-03-23
-  * Hexo 版：<https://github.com/HCLonely/hexo-theme-webstack> ⭐ 507 | 🐛 7 | 🌐 CSS | 📅 2025-09-05
-  * Java 版：<https://github.com/jsnjfz/WebStack-Guns> ⭐ 421 | 🐛 1 | 🌐 Java | 📅 2026-07-30
+  * Hugo 版风格一：<https://github.com/shenweiyan/WebStack-Hugo> ⭐ 1,479 | 🐛 2 | 🌐 Go | 📅 2026-03-23
+  * Hexo 版：<https://github.com/HCLonely/hexo-theme-webstack> ⭐ 505 | 🐛 7 | 🌐 CSS | 📅 2025-09-05
+  * Java 版：<https://github.com/jsnjfz/WebStack-Guns> ⭐ 420 | 🐛 2 | 🌐 Java | 📅 2026-07-30
   * Hugo 版风格二：<https://github.com/iplaycode/webstack-hugo> ⭐ 240 | 🐛 8 | 🌐 HTML | 📅 2024-07-15
   * Vue 版：<https://github.com/Anjaxs/WebStack-vue/tree/master> ⭐ 149 | 🐛 8 | 🌐 CSS | 📅 2023-03-15
   * Typecho 版：<https://www.zmki.cn/5366.html>
@@ -88,7 +88,7 @@
 
 🦩**OneNav**
 
-* 项目地址：[onenav](https://github.com/helloxz/onenav) ⭐ 3,144 | 🐛 44 | 🌐 JavaScript | 📅 2026-10-29
+* 项目地址：[onenav](https://github.com/helloxz/onenav) ⭐ 3,147 | 🐛 44 | 🌐 JavaScript | 📅 2026-12-23
 
 * 项目介绍：使用 PHP + SQLite 3 开发的书签管理系统，将浏览器书签集中式管理，做到一处部署，随处访问。
 
@@ -114,7 +114,7 @@
 
 🦩**极客猿导航**
 
-* 项目地址：[geek-navigation](https://github.com/geekape/geek-navigation) ⭐ 1,907 | 🐛 28 | 🌐 TypeScript | 📅 2024-07-02
+* 项目地址：[geek-navigation](https://github.com/geekape/geek-navigation) ⭐ 1,906 | 🐛 32 | 🌐 TypeScript | 📅 2024-07-02
 
 * 项目介绍：独立开发者的导航站
 
@@ -151,7 +151,7 @@
 
 🦩**WebsiteGuide**
 
-* 项目地址：[WebsiteGuide](https://github.com/mizhexiaoxiao/WebsiteGuide) ⭐ 229 | 🐛 12 | 🌐 Python | 📅 2023-06-30
+* 项目地址：[WebsiteGuide](https://github.com/mizhexiaoxiao/WebsiteGuide) ⭐ 229 | 🐛 13 | 🌐 Python | 📅 2023-06-30
 
 * 企业内部网址导航系统，基于 Python+Django+Vue 开发，具有网址导航、网址管理、用户管理等功能。
 
@@ -173,7 +173,7 @@
 
 🦩**naviii**
 
-* 项目地址：[naviii](https://github.com/eehhh/naviii) ⭐ 229 | 🐛 1 | 🌐 Vue | 📅 2024-02-18
+* 项目地址：[naviii](https://github.com/eehhh/naviii) ⭐ 228 | 🐛 1 | 🌐 Vue | 📅 2024-02-18
 
 * 项目介绍：一个简单优雅的导航页
 
@@ -184,7 +184,7 @@
 
 🦩**团队服务导航**
 
-* 项目地址：[team-nav](https://github.com/tuituidan/team-nav) ⭐ 562 | 🐛 49 | 🌐 Java | 📅 2025-07-11
+* 项目地址：[team-nav](https://github.com/tuituidan/team-nav) ⭐ 561 | 🐛 50 | 🌐 Java | 📅 2025-07-11
 
 * 项目介绍：前后端完整的网址导航服务，本系统定位于研发团队内部使用，提供多种的卡片图标生成方式，以保持页面美观，能将上传的原型压缩包自动生成可访问的地址。
 
@@ -195,7 +195,7 @@
 
 🦩**运维导航**
 
-* 项目地址：[daohang](https://github.com/zhuima/daohang) ⭐ 270 | 🐛 2 | 🌐 Python | 📅 2023-09-11
+* 项目地址：[daohang](https://github.com/zhuima/daohang) ⭐ 270 | 🐛 3 | 🌐 Python | 📅 2023-09-11
 
 * 项目介绍：运维内部使用的导航地址, 运维导航系统，链接导航系统，网址导航系统，导航页面，导航网址。
 
@@ -221,4 +221,4 @@
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2027-01-01._

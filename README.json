@@ -10,16 +10,16 @@
           "children": [],
           "repo_info": {
             "archived": false,
-            "description": "一个轻量导航站，汇总你的所有服务。全平台支持，单文件部署，有配套浏览器插件",
+            "description": "轻量自托管导航站，单文件部署，支持多级分类和跨设备书签同步。官方扩展已上架 Chrome 应用商店。",
             "homepage": "https://demo-tools.mereith.com",
             "id": 439832960,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2025-07-14T05:52:49Z",
-            "open_issues": 58,
+            "last_commit": "2026-12-30T19:40:27Z",
+            "open_issues": 2,
             "owner": "Mereithhh",
             "repo": "van-nav",
-            "stars": 1287,
+            "stars": 1295,
             "topics": []
           },
           "first_seen": "2026-08-28T21:11:31.723Z"
@@ -58,10 +58,10 @@
             "language": "CSS",
             "license": "MIT",
             "last_commit": "2024-05-04T07:39:42Z",
-            "open_issues": 89,
+            "open_issues": 91,
             "owner": "WebStackPage",
             "repo": "WebStackPage.github.io",
-            "stars": 7364,
+            "stars": 7360,
             "topics": [
               "bookmark",
               "dao-hang",
@@ -95,7 +95,7 @@
                 "open_issues": 2,
                 "owner": "shenweiyan",
                 "repo": "WebStack-Hugo",
-                "stars": 1471,
+                "stars": 1479,
                 "topics": [
                   "hugo",
                   "navigation",
@@ -120,7 +120,7 @@
                 "open_issues": 7,
                 "owner": "HCLonely",
                 "repo": "hexo-theme-webstack",
-                "stars": 507,
+                "stars": 505,
                 "topics": [
                   "hexo",
                   "hexo-theme",
@@ -142,10 +142,10 @@
                 "language": "Java",
                 "license": "MIT",
                 "last_commit": "2026-07-30T02:30:49Z",
-                "open_issues": 1,
+                "open_issues": 2,
                 "owner": "jsnjfz",
                 "repo": "WebStack-Guns",
-                "stars": 421,
+                "stars": 420,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:11:31.723Z"
@@ -206,11 +206,11 @@
             "id": 321006020,
             "language": "JavaScript",
             "license": "Apache-2.0",
-            "last_commit": "2026-10-29T05:36:57Z",
+            "last_commit": "2026-12-23T07:28:48Z",
             "open_issues": 44,
             "owner": "helloxz",
             "repo": "onenav",
-            "stars": 3144,
+            "stars": 3147,
             "topics": [
               "bookmark",
               "navigation",
@@ -232,10 +232,10 @@
             "language": "TypeScript",
             "license": "MIT",
             "last_commit": "2024-07-02T05:29:34Z",
-            "open_issues": 28,
+            "open_issues": 32,
             "owner": "geekape",
             "repo": "geek-navigation",
-            "stars": 1907,
+            "stars": 1906,
             "topics": [
               "express",
               "mongodb",
@@ -305,7 +305,7 @@
             "language": "Python",
             "license": "MIT",
             "last_commit": "2023-06-30T03:40:40Z",
-            "open_issues": 12,
+            "open_issues": 13,
             "owner": "mizhexiaoxiao",
             "repo": "WebsiteGuide",
             "stars": 229,
@@ -362,7 +362,7 @@
             "open_issues": 1,
             "owner": "eehhh",
             "repo": "naviii",
-            "stars": 229,
+            "stars": 228,
             "topics": [
               "typescript",
               "vue3"
@@ -383,10 +383,10 @@
             "language": "Java",
             "license": "MIT",
             "last_commit": "2025-07-11T12:57:39Z",
-            "open_issues": 49,
+            "open_issues": 50,
             "owner": "tuituidan",
             "repo": "team-nav",
-            "stars": 562,
+            "stars": 561,
             "topics": []
           },
           "first_seen": "2026-08-28T21:11:31.723Z"
@@ -404,7 +404,7 @@
             "language": "Python",
             "license": "GPL-2.0",
             "last_commit": "2023-09-11T02:24:24Z",
-            "open_issues": 2,
+            "open_issues": 3,
             "owner": "zhuima",
             "repo": "daohang",
             "stars": 270,
@@ -438,7 +438,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T07:59:01.830Z",
+    "last_updated": "2027-01-01T18:14:29.091Z",
     "original_repository_info": {
       "archived": false,
       "description": "🧭 优秀的导航项目，优质的导航站搜集整理",
@@ -447,10 +447,10 @@
       "language": null,
       "license": "MIT",
       "last_commit": "2024-04-20T14:01:03Z",
-      "open_issues": 13,
+      "open_issues": 14,
       "owner": "eryajf",
       "repo": "awesome-navigation",
-      "stars": 672,
+      "stars": 675,
       "topics": [
         "awesome",
         "awesome-list",
